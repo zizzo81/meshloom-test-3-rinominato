@@ -1,1 +1,5 @@
-/ bozza non salvata/nuse <coperchio.scad>/ncube(50);/ncoperchio(50);/n
+// Scatola di prova
+use <coperchio.scad>
+lato = 50;
+cube([lato, lato, 20]);
+translate([60, 0, 0]) coperchio(lato);
