@@ -1,1 +1,1 @@
-module coperchio(l) { cube([l, l, 4]); }
+module coperchio(l) { cube([l, l, 6]); }
