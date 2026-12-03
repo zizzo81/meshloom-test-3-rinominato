@@ -1,3 +1,1 @@
-module coperchio(l) {
-  cube([l, l, 13]); // GitHub
-}
+module coperchio(l) { cube([l, l, 4]); }
