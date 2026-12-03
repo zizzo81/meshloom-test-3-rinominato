@@ -5,3 +5,5 @@ Ancora
 Automatico
 
 Automatico, di nuovo
+
+Dopo la rinomina
