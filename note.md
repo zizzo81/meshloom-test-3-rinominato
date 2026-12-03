@@ -7,3 +7,5 @@ Automatico
 Automatico, di nuovo
 
 Dopo la rinomina
+
+Nome nuovo
